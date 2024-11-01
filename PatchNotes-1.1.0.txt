@@ -1,0 +1,41 @@
+Balance Adjustments:
+
+Victory Condition Change. The first team to destroy the enemy carrier wins. 
+  If both carriers are destroyed at the same time, both teams win. 
+    * Charge in without fear! No more worrying about falling behind in the 
+      tiebreaker should you get destroyed. Let's break those stalemates! 
+    * Ties do tend to be bad for tournaments, which is something we will watch. 
+
+Dysfunction Redesign. Dysfunction now stops the use of all devices, add-ons, 
+  maneuvers, and boosts for 3 seconds. 
+    * Behold! Another terrifying debuff! Get those purges ready. 
+    * As the capstone debuff of a Nova, this should now hold its own opposite 
+      the Stall of a Black Hole. The idea is to offer a trade-off between 
+      Stall's shorter, higher impact and Dysfunction's longer, lower impact. 
+    * This also should flatten the spread between clearing Dysfunction with a 
+      side dash and losing an important two minute long cooldown.
+
+Reduced Carrier Part Regeneration from 20/s to 10/s.
+    * Raid away! This change should make it significantly easier to take parts 
+      down with intermittent bombing. 
+    * In full 4v4 games, parts tend to be destroyed in single, coordinated 
+      bombing runs, without a chance to regenerate at all. Pickup games tend not 
+      to have these focused attacks. This change hopes to bring the two types of 
+      games closer together. 
+
+Collisions. Colliding with an obstacle now costs 50 energy.
+    * Crashing was being used to get a short back dash. Now, it will now be 
+      charged as such. 
+    * Personally, this seems like an interesting sort of emergent gameplay, and 
+      I’m excited to see how it continues to evolve. 
+
+Minor Feature:
+  - The game time is now displayed during the post-match victory lap, bottom 
+    right of the stats window. Good luck with those speed runs! 
+
+Bugfixes:
+  - The boost sound should no longer get stuck running when you are not boosting.
+  - The boost charge time should properly reset after a failed teleport.
+  - Resolved some weird corner cases from adjusting your speed while teleporting.
+  - Resolved yet another corner case where a ship would fail to properly respawn.
+  - Clarified the tooltip for Level 4 combos. 
