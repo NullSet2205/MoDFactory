@@ -1,0 +1,33 @@
+Major Gameplay Change: Shield Regen has been buffed across the board. 
+- Docked shield regeneration has been doubled globally.
+- The Carrier Command "Improve Docking" Add-On now adds 600 flat Shield Regen.
+  - Previously it doubled the rate of Shield Regeneration. 
+
+Reasoning: Currently, good gameplay can involve players waiting in the dock for 
+their shields to recharge, to avoid launching in heavily damaged ships and 
+either get wrecked quickly (and increase their respawn penalty accordingly) or 
+having to play very defensively. In addition to being quite boring, this pattern 
+asymmetrically impacts Arblos and Chorion gunships; the average Arblos shield 
+takes over 4 minutes to fully recharge, twice as long as the average Human 
+Shield. Once an Arblos ship takes substantial damage, they are out of commission 
+for far too long to make an effective heavy bomber or fighter, despite that 
+being their intended role. Chorions face similar struggles. With current values, 
+it's often the case that Human gunships are the only ones that can reliably heal 
+to full. As a result, the limitation of a lower total Shield Capacity does not 
+often bear out in game. Overall, this change should be a relative buff to 
+setups with a low ratio of Shield Regen to Shield Capacity, and a relative nerf 
+to setups with a high ratio of Shield Regen to Shield Capacity. 
+
+Bug Fixes:
+ - Bots now actually wait for their respawn timers before they can launch again.
+   - This will reduce the effectiveness of bot rushes, which became particularly 
+     noticeable following the regen changes. Killing bots is now much more 
+     rewarding, as much as giving them defensive orders more important.
+       - VG5 is a great way to start most matches (:
+ - Dysfunction bugfixes:
+   - Dysfunction now always lasts 3 seconds, no matter what source applied it. 
+   - The tooltip for Hacking Bot Rank 3, Dysfunction Bot, now correctly lists 
+     the updated effect of Dysfunction. 
+   - Dysfunction's graphical and sound effect should no longer restart each 
+     frame when applied to the game host. 
+   - Dysfunction's graphical and sound effects should now happen on client. 
