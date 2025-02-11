@@ -1,0 +1,189 @@
+Humans:
+- Raider Mirror, Raider Straight, and Marauder Straight: Decoy damage reduced 
+  to 50%, 50%, 70% respectively.
+    Marauder Straight had an absolutely game warping damage output. Effectively, 
+    it represented a greater than 50% damage buff to Human bombers, as it  
+    stacked with the average 20% extra damage of Human primary weapons. So,  
+    we're reducing Marauder Straight to the old damage modifier of Raider  
+    Straight, and reducing Raider Mirror and Raider Straight to make room. 
+
+- Rotarion: Locking Time increased from .5s to 2.5s.
+- Proto-Plasma: Damage reduced by 2 at all marks. 
+    As mentioned above, Human primary weapons are vastly superior to the options 
+    available to the other species. Furthermore, there was a lot of overlap  
+    between Pepperbox, Shreddit, and Rotarion. Hopefully this helps bring these  
+    two back in line and diversify the options for Human builds looking for a  
+    Perforation primary. 
+
+
+Guantri:
+- Legionnaire Switch and Calamity Switch: Removed all penalties. (Namely 
+  resistance penalties for Alpha Legionnaire, maneuverability penalties for 
+  Omega Legionnaire, and damage penalties for Alpha and Omega Calamity.)
+    Mark 1 of both of these switches were pretty reasonable, but they did not  
+    scale particularly well, or compare favorably to the popular Add-Ons of  
+    other species. This buff should help to both make the Guantri and their  
+    higher marks more attractive. 
+
+- Sniper Switch: Added +Locking Speed to Omega in place of the -Handling and 
+  increased the magnitude of the changes to Range and Area. 
+    Sniper Switch was kind of just a meme before. It offered a really short  
+    switch timer between Alpha and Omega, but not enough else to really justify  
+    building around it. The goal of this change is to push Sniper Switch builds  
+    to even further extremes. Omega has tremendous range (up to +36 now) and  
+    Alpha has enough area to cover most if not all of your screen (up to +60  
+    now). Additionally, the +Locking Speed in Omega should help keep it possible 
+    to quickly lock onto targets that fall inside the associated narrow  
+    targeting area. Again, this is a large buff to try to compete with what  
+    other species can bring. 
+
+- Resurgence Switch: Replaced Handling bonus with an Energy Regen bonus (+5). 
+  Additionally, fixed a bug in the tooltip that incorrectly listed the Shield 
+  Regen value. 
+    Resurgence is a fan favorite part whose popularity has far outstripped its  
+    performance. The Handling bonus on Resurgence was always kind of a janky  
+    downside. This part has a nice symmetry of three buffs per mode, and Energy  
+    seemed like an appropriate movement related buff to replace Handling. 
+
+- Berserk Switch: Evened out the Shield Restore values with an increase to 
+  Shield Restored in Alpha and a decrease to Shield Damage in Omega. Decreased
+  Switch Timers. 
+    Berserk Switch seemed like should be so good for offering a 30% damage buff. 
+    However, between the high damage incurred by the switch itself and the long 
+    time between switches, in practice it ended up being more awkward that it  
+    was worth. This change should bring the damage output of a Berserk build  
+    closer to that of a Human ship. 
+
+- Radiant Lance: Damage increased by 4 in both modes at all marks.
+    Guantri are supposed to specialize in Ignition damage, but their options  
+    were pretty lackluster. This change should help Radiant Lance seem more  
+    appealing in comparison to Taser and Bipolar. 
+
+
+Arblos:
+- Forward, Backward, and Fly Teleports: Standardized and reduced many of the 
+  capacity requirements.
+- Forward Blast Teleport: Radius increased to 60u.
+- Back Teleport Mark 3: Replaced Back Trail with Back Reverse.
+- Seek Teleports: Reduced the cooldowns by about a third.
+- Part Seek Teleport: Removed the activation time.
+- Dock Seek Teleport: Reduced the activation time from 10s to 5s. 
+    We noticed that Arblos builds tended to either use the Nebula teleports for  
+    their blast effects or the base Forward or Backward teleports for their low  
+    capacity costs. These changes should hopefully make the other choices more  
+    worthwhile. 
+
+- POW-Z14: Increased Power capacity by 60 for all marks.
+- Fountain-Core: Increased Power capacity by 60 and decreased Weight by 40 for 
+  all marks
+    Arblos builds tended to be very constrained by their options for viable  
+    cores. Nearly every build used the ATLAS core. This change should help to  
+    open up the options a bit more. 
+
+- Meteor: Increased Boost by ~300 at all ranks, increased Energy restored by 5 
+  at all ranks, increased Energy penalty by 50 at all ranks, increased 
+  Resistance penalty by 5 per rank (from 10 at all ranks to 10/15/20/25). 
+    Meteor was crazy strong when the game first released. However, it quickly  
+    received two substantial (and well deserved) nerfs. With the changes to  
+    boosting in MoD Factory, the part has kind of languished. Hopefully this  
+    helps restore some of its former glory. 
+
+
+Chorion:
+- Deathkiss: Damage increased by ~9/s at all marks.
+- Dynamo: Damage increased by 1 at all marks. 
+- Hydra: Fire Rate increased by .1/s for marks 2-4, locking time reduced to 1.8 
+  for marks 3 and 4.
+    At the other end of the scale from the Human primary weapons, Chorion  
+    weapons were about 10% below average in their damage output. Furthermore,  
+    five of the eight Chorion primary weapons deal Decay damage, and Leecher  
+    tended to overshadow the other options. This change should help to give each 
+    weapon more of a distinct niche. 
+
+
+Wing Weapons:
+- MiNi: Removed projectile tracking.
+    The MiNi's been quite powerful both for the tremendous bombing power, as  
+    well as for the huge burst of damage it can inflict while dogfighting. As  
+    the Cannon fires its projectiles in a straight line, now so too does the  
+    MiNi. This should help bring its ship-to-ship dominance back in line. 
+
+- Ammo Capacity: Increased the ammo of most secondary weapons by ~50%. 
+    The change also brought to you by the MiNi. One of the nice parts of the  
+    MiNi is that its ammo lifespan matches that of most primary weapons. In  
+    practice, this tends to be a rather minor benefit, as defenders make it  
+    unlikely to finish a full bombing run. So we are increasing the ammo of most 
+    other wing weapons accordingly. Notably, we did not increase the ammo of  
+    Waves or Mines, as their limited ammo serves an important balance purpose.  
+    We will likely be reducing the current tremendous ammo pool of dual wing  
+    weapon setups in a future update. 
+
+- GreenComet: Made available to Humans. (Previously Arblos exclusive.)
+- Finger of God: Made available to Guantri. (Previously Human exclusive.)
+- Decadence: Made available to Chorions. (Previously Guantri exclusive.)
+- Horizon: Made available to Arblos. (Previously Chorion exclusive.)
+    We wanted to enable some new build options by giving each species access a  
+    new Wing Weapon. These seemed to be natural fits and would open up some new  
+    build potentials. 
+
+
+General:
+- Handling: Increased the Handling at the lower end (Cockpits and Wings), 
+  decreased the Handling at the upper end for Arblos. 
+    Ship building is really, really hard, and we wanted to reduce the frequency  
+    with which a newer player would throw together some parts and end up with an 
+    utterly unusable mess. Low Handling seemed one way we could help address  
+    this. Additionally, Arblos had the greatest spread of Handing. Practically,  
+    this meant that the options for viable Wings and Cockpits were constrained  
+    to those that offered usable Handling values. At the same time, Handling is  
+    supposed to be a limitation of the Arblos, and so we wanted to bring the  
+    upper end back in line. 
+
+- All damage is lethal.
+    Notably, this means that Siphon Shield now can destroy enemy ships. In  
+    practice, the secondary weapon could normally destroy a ship put to one  
+    health by Siphon Shield anyhow, so mostly this should serve to remove  
+    confusion for newer players. This also impacts Volcano, Berserk Switch, and  
+    Shield Drain; use caution. 
+
+- Mark Progression: Removed Locking Time increases for various Mark 4 weapons, 
+  removed Resistance decreases for various Marks 2 and 3 parts.
+- Draco (Chorion Wings): Swapped the Handling for Marks 1 and 2.
+    Generally speaking, the progression is that increasing the mark of a part  
+    increases all the numbers it provides. However, there were some places where 
+    that got a bit weird, parts where the Resistances dipped for Mark 2 or 3  
+    only, or where the Locking Time increase for Mark 4 meant that Mark 3 was  
+    the strongest Mark for that weapon. This has been smoothed out. While  
+    finding these inconsistencies, we noticed that Draco seemed to have the  
+    Handling swapped for Marks 1 and 2. 
+
+- Weapon Types: Homing and Bombing renamed to Missile; Cannon, Machine Gun, and 
+  Scattergun renamed to Autocannon. 
+- Weapon Accuracy: Accuracy Stat is now displayed in the Hangar. 
+    The goal here is to tie the Weapon Type more closely to how it functions in  
+    game. Autocannons are hitscan-ish (the exact details are a bit more  
+    complicated, but that's the general idea) while Missiles fire self-propelled 
+    projectiles. The accuracy and fire rate stats cover the rest of the  
+    differences. In reading through the original design document, there was once 
+    more to differentiate the weapon classes, but over time, that got simplified 
+    out. Now, the classes reflect that simplification. 
+    (Thank you Leoscar for the translation help!)
+
+- All Green: Now applies above 66% shield.
+    Previous All Green applied while above 75% shield. With the resistance  
+    changes, the amount of damage a ship can take before losing All Green status 
+    went down slightly, and so these parts seemed due for a similar slight buff. 
+
+- Dysfunction: Duration reduced from 3s to 2s.
+    When we changed Dysfunction, we were debating between 2s and 3s. We wanted  
+    it to be strong, so shot high. We're now tuning it down slightly. 
+
+
+Bugfixes:
+Ships in dock can no longer take damage. This should help with host/client 
+desync and also will hopefully resolve a bug where a ship getting destroyed 
+while in dock would be permanently unusable. 
+
+Selecting a bot's ship should no longer occasionally error out.
+
+Fixed some weird edge cases with the patcher.
