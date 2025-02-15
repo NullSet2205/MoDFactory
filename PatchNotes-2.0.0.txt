@@ -1,3 +1,33 @@
+2.0.1
+Add-Ons
+- Optimize, Supply, and Stealth: No longer blocked by purge immunity
+  and no longer be purgable.
+    When you push a button, something should happen. Now, that's no longer
+    blocked by purge. 
+Sabotage: Deactivate Turrets now steals their turrets, 
+  Carrier Fracture now increases damage to carrier parts.
+    Deactivate Turrets and Carrier Fracture didn't really have an impact to 
+    match that of other Add-Ons. These new effects make for some very
+    interesting games. 
+
+Humans:
+- Mirror Decoy, Multiple Decoys, Multiple Armored: Reduced cooldown
+    These decoys do not add damage. However, they do still provide all the
+    normal utility of a decoy, such as breaking locks and throwing up
+    distractions. With the shorter cooldowns, these decoys should serve as 
+    alternatives to Stealth Decoy for ships looking for an escape tool from
+    their device. 
+    
+
+Minor Changes:
+- Importing a ship now gives it a random color scheme!
+- Bots should teleport back to dock when they get stuck. 
+
+Bug Fix:
+- Fixed a rare crash resulting from making parts available to the Guantri. 
+
+
+2.0.0
 Humans:
 - Raider Mirror, Raider Straight, and Marauder Straight: Decoy damage reduced 
   to 50%, 50%, 70% respectively.
