@@ -1,0 +1,61 @@
+2.0.3
+
+Scattergun rework
+  Scatterguns have greater effective range without damage falloff, but instead 
+  have reduced max range, reduced spread, and divide their damage between their 
+  pellets. Scatterguns have always had incredible potential if you could stay 
+  close enough. With the damage falloff though, it was hard to tell how close 
+  you had to be. Now, you should be able to see the fraction of pellets hitting 
+  the target to better judge your spacing. 
+
+Mine rework
+  Mines now arm more quickly and detect their targets within a larger radius, 
+  but expire after 20 seconds, accelerate more slowly, and only allow for one 
+  mine (or volley of mines) to be placed at a time. The damage, fire rate, and 
+  ammo have also been adjusted. Mines are a uniquely cool tool for defending 
+  an area against incoming gunships. However, they had very little feedback, 
+  either for the mine-layer or for the mine-exploder. Now, they should be a 
+  more active weapon that you deploy in preparation and continue to redeploy as
+  the dogfight continues. 
+
+Most Decoys no longer break locks
+  This takes inspiration from Gheeyom's comment about creating more moments of 
+  vulnerability for humans. By breaking locks and then immediately throwing up 
+  a meat shield, a decoy would usually fully blank two or three volleys. Now, 
+  if you are already locked on, your attack will not be canceled. Instead, 
+  decoys will have to be used preemptively, before the enemy gunships arrive.
+
+Mirror Decoys do still break locks
+  The Mirror Decoy line seemed the one most focused on making a ship as slippery
+  as possible and has seemed lacking in comparison to the other options. So, 
+  this seemed like a fine place to keep that lock-breaking ability around. 
+
+Exploding and Nuclear Decoy damage increased 
+  Exploding Decoys were mostly just worse than the Kamikaze variants, since they 
+  dealt less damage and could not easily target other ships. Now, their damage 
+  has been increased to match (or exceed in the case of Nuclear) the Kamikaze 
+  explosions so you can choose between targeting other ships with Kamikaze or a 
+  larger AoE against the carrier with Exploding. 
+
+Kamikaze and Nuclear Forward Decoy cooldowns reduced
+  Given that these dealt no primary weapon damage, it seemed like they could get 
+  a cooldown reduction. 
+
+Part Seek now always teleports to the enemy carrier
+  Where Dock Seek always brings you home, Part Seek now always brings you to 
+  the enemy. By effectively halving the travel time, this should allow for much
+  more frequent bombing runs, massively raising your overall bombing efficiency. 
+
+Replaced WIDE with Sig-HT (Arblos exclusive WCU)
+  The Arblos weapons don't really scale with targeting area, and so WIDE only 
+  really got used for its capacity requirements. Ar ships frequently use locking 
+  speed, and so now their basic WCU supports that too. 
+
+Calamity Switch's Cooldown has been reduced and now increases with mark
+  This was intended to go out with the last update. 
+
+
+Bug Fixes:
+Bots can now target the Shield Generator.
+Bots will hopefully get stuck less. 
+Fixed another round of typos. 
