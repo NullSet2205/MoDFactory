@@ -1,0 +1,38 @@
+2.0.4
+
+Frequencer (Guantri primary weapon): gained 15u Area Blast in Omega
+  To match the description of being good against carrier parts in Omega. 
+
+Chromatic (Guantri primary weapon): damage down, fire rate up, accuracy up, ammo up
+  This profile should play a bit better with Guantri's ship to ship style. 
+
+Voltage (Guantri primary weapon): now is lock-reset
+  - Alpha lock time and damage down, Omega damage up
+  A Guantri lock-reset seemed cool and this weapon needed something special. 
+
+Gravestar (Chorion primary weapon): gained 30u Area Blast
+  Here's splash to stand out from the Chorion's five Decay primary weapons.   
+
+Cerberus (Human secondary weapon): tooltip now lists the delay
+
+Ares (Human / Arblos secondary weapon): locking time reduced
+  Ares was pretty much strictly worse than any comparable weapon. Since it has 
+  auto targeting, now it has improved locking time too. 
+
+Lashing Star (Guantri / Chorion secondary weapon): works
+  At last! The values in the tooltip didn't match the values in game, and 
+  neither really made sense now that the secondary projectiles actually fire,
+  so those all got adjusted too. Go launch the sun at people! 
+
+Barrage (Arblos secondary weapon): AoE radius and splash damage increased
+  Barrage isn't super accurate, so this was surprisingly bad against the 
+  carrier, to the point where it struggled to kill turrets. Now, it shouldn't. 
+
+All Switches (Guantri devices): cooldowns down
+  Live the dream of swapping between two ships on the fly. 
+
+Part Seek (Arblos device): cooldown down
+  At 45s, it should be easier to sustain bombing runs
+
+Arblos device descriptions: no longer says you take damage on a failed teleport
+  - We removed this in Patch 1.1.0 (Nov 1, 2024), but forgot to update the text 
