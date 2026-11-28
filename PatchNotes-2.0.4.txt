@@ -28,8 +28,9 @@ Barrage (Arblos secondary weapon): AoE radius and splash damage increased
   Barrage isn't super accurate, so this was surprisingly bad against the 
   carrier, to the point where it struggled to kill turrets. Now, it shouldn't. 
 
-All Switches (Guantri devices): cooldowns down
+Almost all Switches (Guantri devices): cooldowns down
   Live the dream of swapping between two ships on the fly. 
+  (Resurgence did not get changed.)
 
 Part Seek (Arblos device): cooldown down
   At 45s, it should be easier to sustain bombing runs
