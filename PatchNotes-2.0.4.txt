@@ -37,3 +37,14 @@ Part Seek (Arblos device): cooldown down
 
 Arblos device descriptions: no longer says you take damage on a failed teleport
   - We removed this in Patch 1.1.0 (Nov 1, 2024), but forgot to update the text 
+
+----------
+
+2.0.5
+
+Part Seek (Arblos device): 
+  Fixed why it would sometimes fail and go to the middle of the map
+
+Multi Decoy Line (Human device):
+  Fixed why it failed to copy the base ship's maneuvers
+
