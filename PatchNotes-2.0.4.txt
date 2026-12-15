@@ -48,3 +48,9 @@ Part Seek (Arblos device):
 Multi Decoy Line (Human device):
   Fixed why it failed to copy the base ship's maneuvers
 
+----------
+
+2.0.6
+
+Multiple Kamikazes (Human device):
+  Fixed why it was copying the maneuvers too well and not kamikazeing
